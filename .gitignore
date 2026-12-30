@@ -1,0 +1,19 @@
+# Power BI temporary / local files
+*.pbit
+*.tmp
+~$*
+
+# SQL local backups
+*.bak
+*.trn
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python (if added later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
